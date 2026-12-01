@@ -9,7 +9,7 @@ readme = "README.md"
 python = "^3.10"
 requests = "^2.33.1"
 yt-dlp = "^2026.3.17"
-loguru = "^0.7.3"
+loguru = ">=0.7.3,<0.9.0"
 unidecode = "^1.4.0"
 
 
